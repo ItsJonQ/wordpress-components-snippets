@@ -17,7 +17,7 @@
 	"devDependencies": {
 		"@wordpress/eslint-plugin": "2.4.0",
 		"eslint": "^5.16.0",
-		"glob": "7.1.4",
+		"glob": "14.0.6",
 		"gray-matter": "4.0.2",
 		"mkdirp": "0.5.1",
 		"prettier": "https://github.com/Automattic/wp-prettier/releases/download/wp-1.17.0/wp-prettier-1.17.0.tgz"
